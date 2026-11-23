@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>token-abuse-playground</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header>
+    <h1>token-abuse-playground</h1>
+    <p class="tagline">A deliberately vulnerable FastAPI lab for JWT, OAuth, and session token attacks.</p>
+  </header>
+
+  <section class="warning" role="alert">
+    <strong>LAB ONLY - DELIBERATELY VULNERABLE SOFTWARE.</strong>
+    Every vulnerability in this application exists for training. Run it on
+    localhost only and never point it at real user traffic.
+  </section>
+
+  <section class="modebar">
+    <span>Current mode:</span>
+    <span id="mode-badge" class="badge">loading</span>
+    <span class="hint">Restart with <code>PIAP_SECURE_MODE=1 uvicorn app:app</code> to enable every fix.</span>
+  </section>
+
+  <main>
+    <h2>Challenges</h2>
+    <table id="challenge-table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Challenge</th>
+          <th>Category</th>
+          <th>Vulnerable endpoint</th>
+          <th>Mode</th>
+          <th>Walkthrough</th>
+        </tr>
+      </thead>
+      <tbody id="challenge-rows">
+        <tr><td colspan="6">Loading...</td></tr>
+      </tbody>
+    </table>
+  </main>
+
+  <footer>
+    <p>
+      Attacks in this lab target its own localhost endpoints only. See the
+      README for safe usage rules, demo credentials, and the demo script.
+    </p>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

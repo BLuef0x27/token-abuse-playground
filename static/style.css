@@ -1,0 +1,134 @@
+/* Minimal styling for the token-abuse-playground index page. */
+
+:root {
+  --bg: #10141c;
+  --panel: #1a2030;
+  --text: #e6e9f0;
+  --muted: #9aa3b5;
+  --accent: #6ea8fe;
+  --vulnerable: #ff5d5d;
+  --secure: #4cd97b;
+  --warning: #2a1d10;
+  --warning-border: #f0a04b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding: 24px 16px 48px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  letter-spacing: 0.02em;
+}
+
+.tagline {
+  margin: 4px 0 0;
+  color: var(--muted);
+}
+
+.warning {
+  margin: 18px 0;
+  padding: 12px 16px;
+  background: var(--warning);
+  border: 1px solid var(--warning-border);
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.warning strong {
+  color: var(--warning-border);
+}
+
+.modebar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  color: var(--muted);
+}
+
+.modebar .hint {
+  font-size: 0.9rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.badge.vulnerable {
+  background: rgba(255, 93, 93, 0.15);
+  color: var(--vulnerable);
+  border: 1px solid var(--vulnerable);
+}
+
+.badge.secure {
+  background: rgba(76, 217, 123, 0.12);
+  color: var(--secure);
+  border: 1px solid var(--secure);
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--panel);
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 0.92rem;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  vertical-align: top;
+}
+
+th {
+  color: var(--muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+}
+
+td code,
+.hint code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.85em;
+  background: rgba(255, 255, 255, 0.06);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+a {
+  color: var(--accent);
+}
+
+footer {
+  margin-top: 28px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
